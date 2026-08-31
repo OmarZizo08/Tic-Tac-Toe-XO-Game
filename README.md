@@ -23,7 +23,7 @@ A classic two-player Tic-Tac-Toe game featuring automated win-condition checking
 ```text
 ├── index.html        # 3x3 Grid Interface
 ├── style.css         # Grid Styling & Turn Animations
-├── app.js            # Game Loop & Win Evaluation Algorithm
+├── script.js         # Game Loop & Win Evaluation Algorithm
 └── README.md         # Documentation
 ```
 
